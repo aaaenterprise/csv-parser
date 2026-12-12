@@ -9,6 +9,8 @@ from csv_parser.models import RawRow
 logger = logging.getLogger(__name__)
 
 
+
+
 def read_csv(file_path: str) -> Iterator[tuple[int, RawRow]]:
     with open(file_path, "r", newline="", encoding="utf-8-sig") as file:
         reader = csv.DictReader(file)
